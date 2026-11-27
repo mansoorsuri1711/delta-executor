@@ -49,7 +49,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/download-delta-executor",
+    path: "/i-download-ang-delta-executor",
     lastMod: LASTMOD,
     changeFreq: "weekly",
     priority: 0.98,
@@ -62,7 +62,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/delta-executor-ios",
+    path: "/delta-executor-para-sa-ios",
     lastMod: LASTMOD,
     changeFreq: "weekly",
     priority: 0.95,
@@ -75,7 +75,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/delta-executor-pc",
+    path: "/delta-executor-para-sa-pc",
     lastMod: LASTMOD,
     changeFreq: "monthly",
     priority: 0.85,
@@ -88,7 +88,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/about-us",
+    path: "/tungkol-sa-amin",
     lastMod: LASTMOD,
     changeFreq: "monthly",
     priority: 0.65,
@@ -101,13 +101,13 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/blog",
+    path: "/gabay",
     lastMod: LASTMOD,
     changeFreq: "weekly",
     priority: 0.8,
   },
   {
-    path: "/blog/how-to-get-delta-executor-key",
+    path: "/gabay/paano-kumuha-ng-delta-executor-key",
     lastMod: LASTMOD,
     changeFreq: "weekly",
     priority: 0.95,
@@ -120,7 +120,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/blog/is-delta-executor-safe",
+    path: "/gabay/ligtas-ba-ang-delta-executor",
     lastMod: LASTMOD,
     changeFreq: "weekly",
     priority: 0.93,
@@ -133,7 +133,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/blog/what-is-delta-executor",
+    path: "/gabay/ano-ang-delta-executor",
     lastMod: LASTMOD,
     changeFreq: "weekly",
     priority: 0.94,
@@ -146,7 +146,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/blog/delta-executor-key-not-working",
+    path: "/gabay/hindi-gumagana-ang-delta-executor-key",
     lastMod: LASTMOD,
     changeFreq: "weekly",
     priority: 0.92,
@@ -159,13 +159,13 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/robux-to-usd",
+    path: "/robux-sa-php",
     lastMod: LASTMOD,
     changeFreq: "weekly",
     priority: 0.96,
   },
   {
-    path: "/how-to-use-delta-executor",
+    path: "/paano-gamitin-ang-delta-executor",
     lastMod: LASTMOD,
     changeFreq: "monthly",
     priority: 0.9,
@@ -178,7 +178,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/delta-executor-troubleshooting",
+    path: "/ayos-ng-problema-sa-delta-executor",
     lastMod: LASTMOD,
     changeFreq: "monthly",
     priority: 0.88,
@@ -191,7 +191,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/delta-executor-mac",
+    path: "/delta-executor-para-sa-mac",
     lastMod: LASTMOD,
     changeFreq: "monthly",
     priority: 0.78,
@@ -204,7 +204,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/delta-executor-vng",
+    path: "/delta-executor-para-sa-vng",
     lastMod: LASTMOD,
     changeFreq: "monthly",
     priority: 0.82,
@@ -217,7 +217,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/delta-executor-discord",
+    path: "/delta-executor-sa-discord",
     lastMod: LASTMOD,
     changeFreq: "weekly",
     priority: 0.9,
@@ -230,7 +230,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/delta-executor-comparison",
+    path: "/paghahambing-ng-delta-executor",
     lastMod: LASTMOD,
     changeFreq: "monthly",
     priority: 0.85,
@@ -243,19 +243,19 @@ export const SITEMAP_PAGES: SitemapPage[] = [
     ],
   },
   {
-    path: "/contact-us",
+    path: "/makipag-ugnayan",
     lastMod: LASTMOD,
     changeFreq: "yearly",
     priority: 0.6,
   },
   {
-    path: "/privacy",
+    path: "/patakaran-sa-privacy",
     lastMod: LASTMOD,
     changeFreq: "yearly",
     priority: 0.4,
   },
   {
-    path: "/disclaimer",
+    path: "/paunawa",
     lastMod: LASTMOD,
     changeFreq: "yearly",
     priority: 0.4,

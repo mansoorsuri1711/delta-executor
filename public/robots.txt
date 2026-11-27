@@ -1,6 +1,17 @@
 # deltaexecutor.com.ph — allow search indexing
+# Googlebot / Search explicitly allowed (Google-Extended below is AI training only)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
 User-agent: *
 Allow: /
+Allow: /gabay
+Allow: /tungkol-sa-amin
+Allow: /paunawa
+Allow: /patakaran-sa-privacy
 Disallow: /api/
 Disallow: /_next/
 

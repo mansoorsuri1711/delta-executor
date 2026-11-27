@@ -8,12 +8,12 @@ import { ANDROID_APK_URL, BRAND_LOGO_MARK, SITE_NAME, SITE_SHORT_NAME } from '@/
 
 const navLinks = [
   { href: '/', label: 'Home' },
-  { href: '/download-delta-executor', label: 'Download' },
-  { href: '/delta-executor-ios', label: 'iOS' },
-  { href: '/delta-executor-pc', label: 'PC' },
-  { href: '/how-to-use-delta-executor', label: 'Paano Gamitin' },
-  { href: '/robux-to-usd', label: 'Robux → PHP' },
-  { href: '/blog', label: 'Blog' },
+  { href: '/i-download-ang-delta-executor', label: 'Download' },
+  { href: '/delta-executor-para-sa-ios', label: 'iOS' },
+  { href: '/delta-executor-para-sa-pc', label: 'PC' },
+  { href: '/paano-gamitin-ang-delta-executor', label: 'Paano Gamitin' },
+  { href: '/robux-sa-php', label: 'Robux → PHP' },
+  { href: '/gabay', label: 'Gabay' },
 ];
 
 export default function Header() {
@@ -76,7 +76,7 @@ export default function Header() {
             href={ANDROID_APK_URL}
             download
             rel="noopener noreferrer"
-            className="hidden items-center rounded-full bg-black px-4 py-2 text-sm font-semibold !text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:bg-neutral-900 sm:inline-flex"
+            className="bfv-outline-btn hidden !px-4 !py-2 text-sm sm:inline-flex"
           >
             I-download ang APK
           </a>

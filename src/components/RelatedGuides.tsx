@@ -125,7 +125,7 @@ export const RELATED_PRESETS = {
     { href: ROUTES.whatIs, label: "Ano ang Delta Executor?" },
     { href: ROUTES.howToUse, label: "Paano gamitin ang Delta Executor" },
     { href: ROUTES.safety, label: "Ligtas ba ang Delta Executor?" },
-    { href: ROUTES.blog, label: "Blog ng Delta Executor" },
+    { href: ROUTES.blog, label: "Mga Gabay ng Delta Executor" },
     { href: ROUTES.home, label: "Home" },
   ],
 } as const;

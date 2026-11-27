@@ -26,13 +26,13 @@ export default function BlogPostSchema({
   breadcrumbOnly = false,
   articleBody,
 }: BlogPostSchemaProps) {
-  const url = `${SITE_ORIGIN}/blog/${slug}`;
+  const url = `${SITE_ORIGIN}/gabay/${slug}`;
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_ORIGIN}/` },
-      { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_ORIGIN}/blog` },
+      { "@type": "ListItem", position: 2, name: "Gabay", item: `${SITE_ORIGIN}/gabay` },
       { "@type": "ListItem", position: 3, name: title, item: url },
     ],
   };

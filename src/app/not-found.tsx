@@ -20,7 +20,7 @@ export default function NotFound() {
           Home
           <span aria-hidden="true">→</span>
         </Link>
-        <Link href="/download-delta-executor" className="bfv-outline-btn bfv-outline-btn-muted">
+        <Link href="/i-download-ang-delta-executor" className="bfv-outline-btn bfv-outline-btn-muted">
           Gabay sa pag-download
         </Link>
       </div>

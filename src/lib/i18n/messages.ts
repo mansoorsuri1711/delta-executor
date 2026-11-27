@@ -248,7 +248,7 @@ const fil: HomeMessages = {
   navNick: "iOS",
   navWhatsapp: "PC",
   navWhat: "Features",
-  navBlog: "Blog",
+  navBlog: "Gabay",
   navAbout: "Tungkol",
   makeStyles: "Download",
   languageLabel: "Wika",

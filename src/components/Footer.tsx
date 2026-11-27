@@ -25,29 +25,29 @@ export default function Footer() {
             <h2 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white/45">Mga Download</h2>
             <ul className="space-y-2.5 text-sm">
               <li><Link href="/" className="text-white/70 hover:text-white">Home</Link></li>
-              <li><Link href="/download-delta-executor" className="text-white/70 hover:text-white">I-download sa Android</Link></li>
-              <li><Link href="/delta-executor-ios" className="text-white/70 hover:text-white">Gabay sa iOS</Link></li>
-              <li><Link href="/delta-executor-pc" className="text-white/70 hover:text-white">Gabay sa PC</Link></li>
-              <li><Link href="/delta-executor-mac" className="text-white/70 hover:text-white">Gabay sa Mac</Link></li>
-              <li><Link href="/delta-executor-vng" className="text-white/70 hover:text-white">VNG (Vietnam)</Link></li>
+              <li><Link href="/i-download-ang-delta-executor" className="text-white/70 hover:text-white">I-download sa Android</Link></li>
+              <li><Link href="/delta-executor-para-sa-ios" className="text-white/70 hover:text-white">Gabay sa iOS</Link></li>
+              <li><Link href="/delta-executor-para-sa-pc" className="text-white/70 hover:text-white">Gabay sa PC</Link></li>
+              <li><Link href="/delta-executor-para-sa-mac" className="text-white/70 hover:text-white">Gabay sa Mac</Link></li>
+              <li><Link href="/delta-executor-para-sa-vng" className="text-white/70 hover:text-white">VNG (Vietnam)</Link></li>
             </ul>
           </div>
 
           <div>
             <h2 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white/45">Mga Gabay</h2>
             <ul className="space-y-2.5 text-sm">
-              <li><Link href="/how-to-use-delta-executor" className="text-white/70 hover:text-white">Paano Gamitin</Link></li>
-              <li><Link href="/delta-executor-troubleshooting" className="text-white/70 hover:text-white">Pag-troubleshoot</Link></li>
-              <li><Link href="/delta-executor-discord" className="text-white/70 hover:text-white">Discord</Link></li>
-              <li><Link href="/delta-executor-comparison" className="text-white/70 hover:text-white">Paghahambing</Link></li>
-              <li><Link href="/robux-to-usd" className="text-white/70 hover:text-white">Robux to USD</Link></li>
-              <li><Link href="/blog" className="text-white/70 hover:text-white">Blog</Link></li>
-              <li><Link href="/blog/what-is-delta-executor" className="text-white/70 hover:text-white">Ano ang Delta?</Link></li>
-              <li><Link href="/blog/how-to-get-delta-executor-key" className="text-white/70 hover:text-white">Key System</Link></li>
-              <li><Link href="/blog/is-delta-executor-safe" className="text-white/70 hover:text-white">Ligtas ba?</Link></li>
-              <li><Link href="/blog/delta-executor-key-not-working" className="text-white/70 hover:text-white">Hindi Gumagana ang Key</Link></li>
-              <li><Link href="/about-us" className="text-white/70 hover:text-white">Tungkol sa Amin</Link></li>
-              <li><Link href="/contact-us" className="text-white/70 hover:text-white">Makipag-ugnayan</Link></li>
+              <li><Link href="/paano-gamitin-ang-delta-executor" className="text-white/70 hover:text-white">Paano Gamitin</Link></li>
+              <li><Link href="/ayos-ng-problema-sa-delta-executor" className="text-white/70 hover:text-white">Pag-troubleshoot</Link></li>
+              <li><Link href="/delta-executor-sa-discord" className="text-white/70 hover:text-white">Discord</Link></li>
+              <li><Link href="/paghahambing-ng-delta-executor" className="text-white/70 hover:text-white">Paghahambing</Link></li>
+              <li><Link href="/robux-sa-php" className="text-white/70 hover:text-white">Robux to USD</Link></li>
+              <li><Link href="/gabay" className="text-white/70 hover:text-white">Gabay</Link></li>
+              <li><Link href="/gabay/ano-ang-delta-executor" className="text-white/70 hover:text-white">Ano ang Delta?</Link></li>
+              <li><Link href="/gabay/paano-kumuha-ng-delta-executor-key" className="text-white/70 hover:text-white">Key System</Link></li>
+              <li><Link href="/gabay/ligtas-ba-ang-delta-executor" className="text-white/70 hover:text-white">Ligtas ba?</Link></li>
+              <li><Link href="/gabay/hindi-gumagana-ang-delta-executor-key" className="text-white/70 hover:text-white">Hindi Gumagana ang Key</Link></li>
+              <li><Link href="/tungkol-sa-amin" className="text-white/70 hover:text-white">Tungkol sa Amin</Link></li>
+              <li><Link href="/makipag-ugnayan" className="text-white/70 hover:text-white">Makipag-ugnayan</Link></li>
             </ul>
           </div>
 
@@ -57,7 +57,7 @@ export default function Footer() {
               {(Object.keys(SOCIAL_LINKS) as Array<keyof typeof SOCIAL_LINKS>).map((key) => (
                 <li key={key}>
                   {key === 'discord' ? (
-                    <Link href="/delta-executor-discord" className="text-white/70 hover:text-white">
+                    <Link href="/delta-executor-sa-discord" className="text-white/70 hover:text-white">
                       {SOCIAL_LABELS[key]}
                     </Link>
                   ) : (
@@ -75,8 +75,8 @@ export default function Footer() {
             </ul>
             <h2 className="mb-3 text-sm font-semibold uppercase tracking-wider text-white/45">Legal</h2>
             <ul className="space-y-2.5 text-sm">
-              <li><Link href="/privacy" className="text-white/70 hover:text-white">Patakaran sa Privacy</Link></li>
-              <li><Link href="/disclaimer" className="text-white/70 hover:text-white">Disclaimer</Link></li>
+              <li><Link href="/patakaran-sa-privacy" className="text-white/70 hover:text-white">Patakaran sa Privacy</Link></li>
+              <li><Link href="/paunawa" className="text-white/70 hover:text-white">Disclaimer</Link></li>
             </ul>
           </div>
         </div>

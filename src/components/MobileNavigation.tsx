@@ -42,30 +42,30 @@ export default function MobileNavigation() {
       title: 'MGA DOWNLOAD',
       items: [
         { href: '/', label: 'Home' },
-        { href: '/download-delta-executor', label: 'I-download ang Android APK' },
-        { href: '/delta-executor-ios', label: 'Gabay sa iOS' },
-        { href: '/delta-executor-pc', label: 'Gabay sa PC' },
-        { href: '/delta-executor-mac', label: 'Gabay sa Mac' },
-        { href: '/delta-executor-discord', label: 'Discord' },
-        { href: '/delta-executor-comparison', label: 'Paghahambing' },
+        { href: '/i-download-ang-delta-executor', label: 'I-download ang Android APK' },
+        { href: '/delta-executor-para-sa-ios', label: 'Gabay sa iOS' },
+        { href: '/delta-executor-para-sa-pc', label: 'Gabay sa PC' },
+        { href: '/delta-executor-para-sa-mac', label: 'Gabay sa Mac' },
+        { href: '/delta-executor-sa-discord', label: 'Discord' },
+        { href: '/paghahambing-ng-delta-executor', label: 'Paghahambing' },
       ],
     },
     {
       title: 'MGA GABAY AT IBA PA',
       items: [
-        { href: '/how-to-use-delta-executor', label: 'Paano Gamitin' },
-        { href: '/robux-to-usd', label: 'Robux to USD Converter' },
-        { href: '/delta-executor-troubleshooting', label: 'Pag-troubleshoot' },
-        { href: '/delta-executor-vng', label: 'VNG (Vietnam)' },
-        { href: '/blog', label: 'Blog' },
-        { href: '/blog/what-is-delta-executor', label: 'Ano ang Delta?' },
-        { href: '/blog/how-to-get-delta-executor-key', label: 'Gabay sa Key System' },
-        { href: '/blog/is-delta-executor-safe', label: 'Ligtas ba?' },
-        { href: '/blog/delta-executor-key-not-working', label: 'Hindi Gumagana ang Key' },
-        { href: '/about-us', label: 'Tungkol sa Amin' },
-        { href: '/contact-us', label: 'Makipag-ugnayan' },
-        { href: '/privacy', label: 'Patakaran sa Privacy' },
-        { href: '/disclaimer', label: 'Disclaimer' },
+        { href: '/paano-gamitin-ang-delta-executor', label: 'Paano Gamitin' },
+        { href: '/robux-sa-php', label: 'Robux to USD Converter' },
+        { href: '/ayos-ng-problema-sa-delta-executor', label: 'Pag-troubleshoot' },
+        { href: '/delta-executor-para-sa-vng', label: 'VNG (Vietnam)' },
+        { href: '/gabay', label: 'Gabay' },
+        { href: '/gabay/ano-ang-delta-executor', label: 'Ano ang Delta?' },
+        { href: '/gabay/paano-kumuha-ng-delta-executor-key', label: 'Gabay sa Key System' },
+        { href: '/gabay/ligtas-ba-ang-delta-executor', label: 'Ligtas ba?' },
+        { href: '/gabay/hindi-gumagana-ang-delta-executor-key', label: 'Hindi Gumagana ang Key' },
+        { href: '/tungkol-sa-amin', label: 'Tungkol sa Amin' },
+        { href: '/makipag-ugnayan', label: 'Makipag-ugnayan' },
+        { href: '/patakaran-sa-privacy', label: 'Patakaran sa Privacy' },
+        { href: '/paunawa', label: 'Disclaimer' },
       ],
     },
   ];
@@ -184,7 +184,7 @@ export default function MobileNavigation() {
                   <li key={key}>
                     {key === 'discord' ? (
                       <Link
-                        href="/delta-executor-discord"
+                        href="/delta-executor-sa-discord"
                         onClick={() => setIsOpen(false)}
                         className="inline-block rounded-lg border px-3 py-1.5 text-xs font-semibold"
                         style={{
